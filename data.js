@@ -10,7 +10,11 @@ window.STORY = {
       label: "Overview",
       title: "A new owner, a new philosophy",
       timeline: [
+        ["Nov 3–5, 2020", "Before Musk: #StopTheSteal and “STOP THE COUNT!” spread on Twitter"],
+        ["Jan 6, 2021", "Before Musk: Capitol attack, organized in plain sight online"],
+        ["Jan 8, 2021", "Before Musk: Twitter permanently suspends Trump"],
         ["Oct 27, 2022", "Elon Musk completes his purchase of Twitter"],
+        ["Nov 19, 2022", "Musk reinstates Trump’s account after a poll"],
         ["Nov 23, 2022", "COVID-19 misleading-information policy no longer enforced"],
         ["Nov 24, 2022", "Musk announces an “amnesty” for suspended accounts"],
         ["Dec 12, 2022", "Trust & Safety Council dissolved"],
@@ -43,7 +47,7 @@ window.STORY = {
         },
         {
           h: "How to read this page",
-          html: `<p>Six cases follow. On the left are the screenshots. <strong>Click a collage</strong> to open it full-screen, then <strong>click a screenshot</strong> to zoom in. On the right are the context, why it matters, and what Twitter should be doing instead.</p>`
+          html: `<p>Seven cases follow, one of them from before Musk’s ownership, for comparison. On the left are the screenshots. <strong>Click a collage</strong> to open it full-screen, then <strong>click a screenshot</strong> to zoom in. On the right are the context, why it matters, and what Twitter should be doing instead.</p>`
         }
       ]
     },
@@ -248,6 +252,85 @@ window.STORY = {
       ]
     },
 
+    /* ------------------------------------------------------------- CAPITOL */
+    {
+      id: "capitol",
+      kind: "collage",
+      color: "#f87171",
+      label: "Election disinformation",
+      title: "January 6: the baseline from before Musk",
+      images: [
+        {
+          src: "imgs/capitol4.png", w: 1269, h: 478,
+          alt: "Tweet by Jack Posobiec on Nov 3, 2020 reading #StopTheSteal, 1,121 retweets and 5,067 likes",
+          caption: "Nov 3, 2020, Election Day: the hashtag #StopTheSteal, posted by a verified account. 1,121 retweets, 5,067 likes."
+        },
+        {
+          src: "imgs/capitol5.png", w: 1201, h: 574,
+          alt: "Tweet by Donald Trump on Nov 5, 2020 reading STOP THE COUNT!, 37.9K retweets, 84.3K quote tweets, 175.5K likes",
+          caption: "Nov 5, 2020: “STOP THE COUNT!” 37.9K retweets, 84.3K quote tweets, 175.5K likes."
+        },
+        {
+          src: "imgs/capitol2.png", w: 1147, h: 555,
+          alt: "Poster reading Operation Occupy The Capitol, Jan 6th 2021, All 50 States, 12:00pm, with hashtags WeAreTheStorm, 1776Rebel and OccupyCapitols",
+          caption: "“Operation Occupy The Capitol,” Jan 6, 2021, 12:00pm. The poster circulated on 8kun, Gab, Twitter and other platforms, and was linked to QAnon accounts."
+        },
+        {
+          src: "imgs/capitol3.png", w: 525, h: 813,
+          alt: "Tweets from Jan 5 and 6, 2021: PATRIOTS, ARE YOU READY TO FIGHT; FIGHT! FIGHT! FIGHT!; 1 Navy Seal quoting a post asking how many Marines it would take to arrest 70% of Congress",
+          caption: "Jan 5–6, 2021: “PATRIOTS, ARE YOU READY TO FIGHT,” “FIGHT! FIGHT! FIGHT!” and a quote-post asking “How many Marines would it take to arrest 70% of Congress?”"
+        },
+        {
+          src: "imgs/capitol6.png", w: 1192, h: 460,
+          alt: "Tweet by Donald Trump on Jan 6, 2021 at 8:17 AM: States want to correct their votes... All Mike Pence has to do is send them back to the States, AND WE WIN. Do it Mike, this is a time for extreme courage!",
+          caption: "Jan 6, 2021, 8:17 AM: “All Mike Pence has to do is send them back to the States, AND WE WIN. Do it Mike, this is a time for extreme courage!”"
+        },
+        {
+          src: "imgs/capitol1.png", w: 486, h: 760,
+          alt: "Tweet by Lin Wood on Jan 6, 2021 at 11:23 AM: The time has come Patriots. TODAY IS OUR DAY, with a 1776 Again flag image",
+          caption: "Jan 6, 2021, 11:23 AM: “The time has come Patriots… There will not be another chance… TODAY IS OUR DAY.”"
+        },
+        {
+          src: "imgs/capitol7.png", w: 1075, h: 769,
+          alt: "Ali Alexander filming himself with a view of the US Capitol and the crowd, saying he does not disavow or denounce the attack",
+          caption: "Jan 6, 2021: Ali Alexander films himself overlooking the Capitol as the attack goes on: “I don’t disavow this. I do not denounce this.”"
+        }
+      ],
+      steps: [
+        {
+          h: "What happened",
+          html: `<p><strong>This case comes from before Musk.</strong> We include it because it is the event that trust-and-safety rules were built to prevent, and because the same pattern shows up in the Brazil case.</p>
+          <p>On <strong>Election Day, Nov 3, 2020</strong>, the hashtag <strong>#StopTheSteal</strong> was already on Twitter, posted by a verified account. On <strong>Nov 5</strong>, President Trump tweeted <strong>“STOP THE COUNT!”</strong> On <strong>Dec 19</strong> he tweeted “Big protest in DC on January 6th. Be there, will be wild!” and on <strong>Dec 26</strong> activist Ali Alexander told followers “President Trump invited you so now it’s your turn to invite a fellow patriot.”</p>
+          <p>On <strong>Jan 6, 2021</strong>, posts called on “patriots” to fight, a poster for “Operation Occupy The Capitol” was circulating online, and Trump tweeted at 8:17 AM that Vice President Pence could “send them back to the States.” Later that day Alexander filmed the attack and said he did not denounce it.</p>
+          <p>Twitter <strong>permanently suspended Trump on Jan 8, 2021</strong>, citing the risk of further incitement of violence. On <strong>Nov 19, 2022</strong>, weeks after buying the company, Musk reinstated the account after a poll in which about 15 million accounts voted and 51.8% said yes.</p>`
+        },
+        {
+          h: "Why this is a problem",
+          html: `<ul>
+            <li><strong>It was organized in plain sight.</strong> The DFRLab’s timeline notes that most of the material was posted openly on social platforms and forums, in the weeks before the attack.</li>
+            <li><strong>The biggest reach came from big accounts.</strong> “STOP THE COUNT!” alone drew over 84,000 quote tweets and 175,000 likes, and the #StopTheSteal post came from a verified account.</li>
+            <li><strong>It is hard to prove cause.</strong> The same timeline warns that aggregate social-media metrics “do not illustrate causality” the way individual posts do. We are showing what was posted and when, not claiming Twitter alone caused the attack.</li>
+            <li><strong>The suspension came after the harm, not before it,</strong> and the 2022 reinstatement shows how quickly a platform can reverse a safety decision once leadership changes. This is the same reactive pattern as the other cases.</li>
+          </ul>`
+        },
+        {
+          h: "What Twitter should do",
+          html: `<ul>
+            <li><strong>Apply incitement rules to the biggest accounts first.</strong> A call to “fight” from a head of state, with a date and a place, carries more risk than the same words from a small account.</li>
+            <li><strong>Add friction on election-result claims,</strong> such as context labels and limits on resharing, while results are still being counted and certified.</li>
+            <li><strong>Watch for event mobilization,</strong> for example posters, hashtags and dates that repeat across accounts, and share signals with other platforms where it is also spreading.</li>
+            <li><strong>Write down reinstatement criteria.</strong> If a suspended account returns, publish what changed and how future violations will be handled, rather than deciding by poll.</li>
+          </ul>
+          <details class="sources"><summary>Sources</summary><ul>
+            <li><a href="https://www.justsecurity.org/74622/stopthesteal-timeline-of-social-media-and-extremist-activities-leading-to-1-6-insurrection/" target="_blank" rel="noopener">Just Security / DFRLab: #StopTheSteal timeline of social media and extremist activities (Feb 2021)</a></li>
+            <li><a href="https://eagleton.rutgers.edu/wp-content/uploads/2021/01/NCRI-Assessment-of-the-Capitol-Riots-2.pdf" target="_blank" rel="noopener">Rutgers Miller Center / NCRI: Assessment of the Capitol Riots (Jan 2021)</a></li>
+            <li><a href="https://www.aljazeera.com/news/2022/11/20/elon-musk-reinstates-donald-trumps-twitter-account" target="_blank" rel="noopener">Al Jazeera: Musk reinstates Trump’s Twitter account</a></li>
+            <li><a href="https://www.axios.com/2022/11/20/donald-trump-back-on-twitter-elon-musk" target="_blank" rel="noopener">Axios: Trump back on Twitter after Musk poll</a></li>
+          </ul></details>`
+        }
+      ]
+    },
+
     /* ----------------------------------------------------------- VOICE ACTOR */
     {
       id: "voiceactor",
@@ -407,6 +490,7 @@ window.STORY = {
         ["Health", "Label and downrank, don’t go silent"],
         ["Extremism", "Watch for code words and coordination"],
         ["AI images", "Safety before launch, not paywalls"],
+        ["Elections", "Don’t let calls to overturn results go viral"],
         ["Pile-ons", "Slow the surge, protect the target"],
         ["Reach", "One rulebook, enforced at every size"],
         ["Allegations", "Label them, and give a right of reply"]
