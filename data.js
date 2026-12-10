@@ -26,11 +26,16 @@ window.STORY = {
       ],
       steps: [
         {
-          h: "A new owner, a new philosophy",
-          html: `<p>Elon Musk closed his purchase of Twitter on <strong>October 27, 2022</strong>, promising a platform with more free speech. Within weeks, several of the systems that kept the worst content in check had been switched off or removed.</p>`
+          h: "A new owner, a new approach",
+          html: `<p>"The purpose of Twitter is to serve the public conversation. We serve our global audience
+          by focusing on the needs of the people who use our service, and we put them first in every step
+          we take. We want to be a global town square, where people from around the world come
+          together in an open and free exchange of ideas. We must be a trusted and healthy place that
+          supports free and open democratic debate." - Jack Dorsey, Previous CEO of Twitter</p>
+          <p>Elon Musk closed his purchase of Twitter on <strong>October 27, 2022</strong>, promising a platform with more free speech. Within weeks, The old moderation systems were replaced with community notes.</p>`
         },
         {
-          h: "What changed, fast",
+          h: "What changed",
           html: `<ul>
             <li>On <strong>Nov 23, 2022</strong> Twitter stopped enforcing its COVID-19 misleading-information policy.</li>
             <li>On <strong>Nov 24</strong> Musk announced an “amnesty” for suspended accounts. One developer’s tally counted close to <strong>12,000</strong> reinstated accounts.</li>
@@ -80,14 +85,16 @@ window.STORY = {
         {
           h: "What happened",
           html: `<p>On <strong>November 23, 2022</strong>, Twitter updated a help page to say it was <strong>“no longer enforcing the COVID-19 misleading information policy.”</strong> Until then it had labeled or removed false claims about the vaccines. Its own notice cited more than <strong>8,400 tweets removed</strong> and <strong>11.5 million accounts challenged</strong> worldwide.</p>
-          <p>The screenshots are from a search for “vaccine covid 19” in late November 2026. The top results include sweeping claims and promoted videos, next to a clip from a real news segment. None shows a label or context note. <em>We have not verified these claims. The point is that readers get no signal about which is which.</em></p>`
+          <p>The screenshots are from a search for “vaccine covid 19” in late November 2026. The top results include sweeping claims and promoted videos, next to a clip from a real news segment. Twitter as platform failed to fact-check these claims. Leading to misinformation spreading. It puts the responsibility on users to provide community notes, but those takes time to be approved.</p>`
         },
         {
           h: "Why this is a problem",
           html: `<ul>
-            <li>“Top” search ranks by engagement, so the most provocative claims rise first, whether or not they are accurate.</li>
+            <li>“Top” search ranks by engagement: comments, retweets, and likes. Creating a feedback loop where misleading information can gain visibility more easily.</li>
             <li>Without labels, a verified badge, a video thumbnail and a news clip all carry the same weight.</li>
             <li>People search health questions at the moment they are making health decisions. Public-health experts warned when the policy ended that dropping it could discourage vaccination.</li>
+            <li>Twitter's algorithm chosen these misinformation posts to push to the top of search results. </li>
+            <li>THis kind of misinformation can spread rapidly and discourage people from getting vaccinated. Leading to public health risks. Such as the recent measles outbreaks.</li>
           </ul>`
         },
         {
@@ -101,6 +108,7 @@ window.STORY = {
           <details class="sources"><summary>Sources</summary><ul>
             <li><a href="https://www.cnbc.com/2022/11/29/twitter-stops-policing-covid-19-misinformation-under-ceo-elon-musk.html" target="_blank" rel="noopener">CNBC: Twitter stops policing Covid-19 misinformation</a></li>
             <li><a href="https://www.npr.org/2022/11/29/1139822833/twitter-covid-misinformation-policy-not-enforced" target="_blank" rel="noopener">NPR: Twitter will no longer enforce its COVID misinformation policy</a></li>
+            <li><a href="https://www.cureus.com/articles/379966-the-2025-united-states-measles-crisis-when-vaccine-hesitancy-meets-reality#!/" target="_blank" rel="noopener">Recent Measles Outbreaks</a></li>
           </ul></details>`
         }
       ]
@@ -154,7 +162,7 @@ window.STORY = {
         {
           h: "What happened",
           html: `<p>On <strong>January 8, 2023</strong>, a week after President Lula’s inauguration, thousands of supporters of the defeated Jair Bolsonaro stormed Brazil’s Congress, Supreme Court and presidential palace.</p>
-          <p>Organizers used a code phrase, <strong>“Festa da Selma”</strong> (“Selma’s party”), a play on <em>Festa da Selva</em>, a military war cry. One São Paulo researcher found it appeared on Twitter about <strong>three days</strong> before the attack and was shared by more than <strong>10,000 accounts</strong>. That is a single analysis, so treat the exact figures as approximate. Posts on Jan 7–8 announced buses, invited “patriots,” and repeated claims, rejected by Brazil’s electoral authorities, that the election was stolen.</p>`
+          <p>Organizers used a code phrase, <strong>“Festa da Selma”</strong> (“Selma’s party”), a play on <em>Festa da Selva</em>, a military war cry. One São Paulo researcher found it appeared on Twitter about <strong>three days</strong> before the attack and was shared by more than <strong>10,000 accounts</strong>. Posts on Jan 7–8 announced buses, invited “patriots,” and repeated claims, rejected by Brazil’s electoral authorities, that the election was stolen.</p>`
         },
         {
           h: "Why this is a problem",
@@ -162,6 +170,7 @@ window.STORY = {
             <li><strong>It was a trend, not a one-off.</strong> The chart shows weeks of rising “patriotas” activity, with a coup-letter rumor on Dec 1, calls to join military-HQ camps on Dec 9, and buses set on fire on Dec 13, before the spike.</li>
             <li><strong>Code words beat keyword filters.</strong> Catching “Selma’s party” takes local-language experts and context, which is the kind of capacity cut when teams shrink.</li>
             <li><strong>Twitter was one link in a loop.</strong> The HKS study found that Twitter activity predicted spread on WhatsApp and in news coverage. It does not say Twitter caused the attack, but it shows the platform amplified the mobilization.</li>
+            <li><strong>It happened again.</strong> Three years after the US Capitol attack, similar tactics were used in Brazil. And twitter played a role in amplifying the misinformation. No actions taken, nothing learned from mistakes.</li>
           </ul>`
         },
         {
@@ -176,6 +185,11 @@ window.STORY = {
             <li><a href="https://apublica.org/sentinela/2023/01/bolsonaristas-usam-codigo-festa-da-selma-para-coordenar-invasao-em-brasilia/" target="_blank" rel="noopener">Agência Pública: “Festa da Selma” code</a></li>
             <li><a href="https://misinforeview.hks.harvard.edu/wp-content/uploads/2024/04/ozawa_brazil_capitol_attack_20240409.pdf" target="_blank" rel="noopener">HKS Misinformation Review: Brazilian Capitol attack (Ozawa et al., 2024)</a></li>
             <li><a href="https://www.npr.org/2023/01/09/1147881560/the-attack-on-brazils-congress-was-stoked-by-social-media-and-by-trump-allies" target="_blank" rel="noopener">NPR: attack stoked by social media</a></li>
+            <li><a href="https://x.com/CamilaRjUsa/status/1612184654974533632" target="_blank" rel="noopener">Camila tweet Brazil</a></li>
+            <li><a href="https://x.com/Alexand59517985/status/1611811555619864581" target="_blank" rel="noopener">Alexandre tweet Brazil</a></li>
+            <li><a href="https://web.archive.org/web/20230108224316/https://twitter.com/mito_2018/status/1611512336833028096" target="_blank" rel="noopener">Wayback archive brazil tweet 1</li>
+            <li><a href="https://web.archive.org/web/20230113042931/https://twitter.com/TaquesWalkyria/status/1611668321056727046" target="_blank" rel="noopener">Wayback archive brazil tweet 2</li>
+            <li><a href="https://web.archive.org/web/20230125172415/https://twitter.com/vozdopovobrazil/status/1612159792302227458" target="_blank" rel="noopener">Wayback archive brazil tweet 3</li>
           </ul></details>`
         }
       ]
@@ -247,6 +261,8 @@ window.STORY = {
             <li><a href="https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-launches-investigation-into-x-over-grok-sexualised-imagery" target="_blank" rel="noopener">Ofcom investigation</a></li>
             <li><a href="https://www.ctvnews.ca/sci-tech/article/elon-musks-grok-can-no-longer-undress-images-of-real-people-on-x/" target="_blank" rel="noopener">CTV: Grok can no longer undress real people on X</a></li>
             <li><a href="https://www.pbs.org/newshour/nation/x-blocks-some-taylor-swift-searches-as-deepfake-explicit-images-circulate" target="_blank" rel="noopener">PBS: X blocks Taylor Swift searches (2024)</a></li>
+            <li><a href="https://www.nytimes.com/2026/01/22/technology/grok-x-ai-elon-musk-deepfakes.html" target="_blank" rel="noopener">NYTimes: Grok AI floods X with Sexual images</a></li>
+            <li><a href="https://www.theguardian.com/commentisfree/2026/jan/06/elon-musk-grok-chatbot-children-x-owner" target="_blank" rel="noopener">The Guardian: Grok chatbot and sexualized images of children</a></li>
           </ul></details>`
         }
       ]
@@ -308,7 +324,7 @@ window.STORY = {
           h: "Why this is a problem",
           html: `<ul>
             <li><strong>It was organized in plain sight.</strong> The DFRLab’s timeline notes that most of the material was posted openly on social platforms and forums, in the weeks before the attack.</li>
-            <li><strong>The biggest reach came from big accounts.</strong> “STOP THE COUNT!” alone drew over 84,000 quote tweets and 175,000 likes, and the #StopTheSteal post came from a verified account.</li>
+            <li><strong>The biggest reach came from big accounts.</strong> “STOP THE COUNT!” alone drew over 84,000 quote tweets and 175,000 likes, and the #StopTheSteal post came from the US president's account. Nothing was done to prevent the raid.</li>
             <li><strong>It is hard to prove cause.</strong> The same timeline warns that aggregate social-media metrics “do not illustrate causality” the way individual posts do. We are showing what was posted and when, not claiming Twitter alone caused the attack.</li>
             <li><strong>The suspension came after the harm, not before it,</strong> and the 2022 reinstatement shows how quickly a platform can reverse a safety decision once leadership changes. This is the same reactive pattern as the other cases.</li>
           </ul>`
@@ -359,10 +375,11 @@ window.STORY = {
         {
           h: "Why this is a problem",
           html: `<ul>
-            <li><strong>A 280-character verdict on a named person</strong> can reach a million people before the facts are known.</li>
+            <li><strong>A verdict on a named person</strong> can reach a million people before the facts are known.</li>
             <li><strong>The correction arrives late and small.</strong> A Community Note is crowd-rated and sits under a post that is already viral.</li>
             <li><strong>Quote-posts and replies reward outrage.</strong> Each reaction pulls in the next fan, until the argument is between fanbases rather than the people involved.</li>
             <li>The targets were working actors, and some were not the people the anger was meant for.</li>
+            <li>Promoting fandom wars to drive traffic, disregarding the harm caused. The priority is given to engagement metrics.</li>
           </ul>`
         },
         {
@@ -399,7 +416,7 @@ window.STORY = {
         {
           h: "What happened",
           html: `<p>On <strong>January 8, 2026</strong>, protesters outside a synagogue in Queens, New York chanted “say it loud, say it clear, we support Hamas here.” Political figures condemned it. On <strong>January 9</strong>, streamer Hasan Piker quoted the video and wrote that <strong>“hamas is a thousand times better than the fascist settler colonial apartheid state.”</strong> The post drew <strong>2.1M views</strong>. A follow-up said he did not expect a US politician to come out as “pro hamas.”</p>
-          <p>Hamas is designated a terrorist organization by the United States. We quote the post and leave the judgment to you.</p>`
+          <p><strong>Hamas is designated a terrorist organization by the United States.</strong> </p>`
         },
         {
           h: "Why this is a problem",
@@ -408,6 +425,7 @@ window.STORY = {
             <li><strong>Nobody can tell how the rule is applied.</strong> A post praising a designated group stays up with millions of views. Is it covered by the exception or not? X does not say.</li>
             <li><strong>Reach changes the stakes.</strong> The same sentence from a small account would not spread; from a large one it is amplified, and this one was aimed at an event at a synagogue.</li>
             <li>Opaque enforcement frustrates both people who want posts removed and people who want a clear free-speech guarantee.</li>
+            <li>Similar to president Trump's incidents, the platform failed to prevent the spread of misinformation and hate speech. Popular individuals are given some sort of protection against consequences.</li>
           </ul>`
         },
         {
@@ -487,33 +505,26 @@ window.STORY = {
       label: "What should change",
       title: "Free speech needs rules to work",
       recap: [
-        ["Health", "Label and downrank, don’t go silent"],
-        ["Extremism", "Watch for code words and coordination"],
-        ["AI images", "Safety before launch, not paywalls"],
-        ["Elections", "Don’t let calls to overturn results go viral"],
-        ["Pile-ons", "Slow the surge, protect the target"],
-        ["Reach", "One rulebook, enforced at every size"],
-        ["Allegations", "Label them, and give a right of reply"]
+        ["Health", "There needs to be preventive measures to stop misinformation from spreading, especially when it comes to medical knowledge."],
+        ["Extremism", "Better system to detect and prevent calls to violence, restricting the reach of extremist content."],
+        ["AI images", "Baseline safety rules for AI image tools, especially when it comes to sexualized content and minors."],
+        ["Elections", "Increase moderation capacity and local-language expertise, especially during elections and civic events."],
+        ["Pile-ons", "Restrict replies and quote-posts when a post about a named person surges, and give victims tools to filter spam and harassment."],
+        ["Reach", "One standarized set of rules, applied the same way at every follower count, regardless of their social status."],
+        ["Allegations", "Allow the accused to respond, allowing same exposure for both sides, and label posts as allegations until verified."],
       ],
       steps: [
         {
           h: "Free speech needs rules to work",
-          html: `<p>Every case here involves speech. The problem in each is the <em>absence of working guardrails</em>: policies switched off, teams cut, rules enforced unevenly, and tools shipped before they were safe. A platform where the loudest and most coordinated voices win is not freer. It just works better for them.</p>`
+          html: `<p>Every case here involves speech. The problem in each is the <em>absence of working guardrails</em>: policies switched off, teams cut, rules enforced unevenly, and tools shipped before they were safe. X as a platform, to bring a global marketplace of ideas had lost its original mission. A malicious actor who’s promoted by the algorithm not because its ideas are good, but because of the outrage driving traffic for the site.</p>`
         },
         {
-          h: "What Twitter should do",
-          html: `<ol class="asks">
-            <li><strong>Rebuild safety capacity:</strong> trust-and-safety staff with local-language expertise, plus an independent safety council.</li>
-            <li><strong>Write clear rules and enforce them the same way,</strong> at every follower count.</li>
-            <li><strong>Ship AI features safely,</strong> with red-teaming and hard blocks before launch.</li>
-            <li><strong>Add friction where harm travels fastest:</strong> pile-ons, calls to violence, unverified allegations.</li>
-            <li><strong>Be transparent:</strong> publish enforcement data and explain high-reach decisions.</li>
-            <li><strong>Protect the targets</strong> with filtering, lockdown tools and fast appeals.</li>
-          </ol>`
+          h: "Free speech, monetized",
+          html: `<p>The original mission of Free Speech and a global place to exchange ideas had been eroded by the drive for profit. For Twitter to accomplish this goal, it seeks to use the data it has to drive maximum amount of traffic to boost its advertising business. Selecting contents with no care for factual truth and its wellbeing of the user. Changes to the checkmark systems and its new monetization program shows how it is incentivizing users to post whatever can drive the most click, rather than genuine place to exchange ideas. It has turned its human user into a content machine that keeps pumping out individual posts similar to a digital piecework to whatever content is profitable.</p>`
         },
         {
           h: "About this project",
-          html: `<p>This is an independent commentary project. Screenshots are reproduced for commentary and education. Claims inside screenshots are not endorsed and, where they are unverified, are labeled that way. Each section lists its sources. This project is not affiliated with X Corp.</p>
+          html: `<p>This is an independent commentary project. Screenshots are reproduced for commentary and education. Claims inside screenshots are not endorsement from the author. Each section below has its sources. This project is not affiliated with X Corp (also known as Twitter)</p>
           <p>The website was made with the help of Claude. All words are written by Haoyu Lin and Xiaohui Chen.</p>`
         }
       ]
