@@ -513,7 +513,8 @@ window.STORY = {
         },
         {
           h: "About this project",
-          html: `<p>This is an independent commentary project. Screenshots are reproduced for commentary and education. Claims inside screenshots are not endorsed and, where they are unverified, are labeled that way. Each section lists its sources. This project is not affiliated with X Corp.</p>`
+          html: `<p>This is an independent commentary project. Screenshots are reproduced for commentary and education. Claims inside screenshots are not endorsed and, where they are unverified, are labeled that way. Each section lists its sources. This project is not affiliated with X Corp.</p>
+          <p>The website was made with the help of Claude. All words are written by Haoyu Lin and Xiaohui Chen.</p>`
         }
       ]
     }
